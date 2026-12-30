@@ -2,9 +2,8 @@
 slug: dream-vs-waking-world-which-is-real
 title: "Dream vs. Waking World: Which Is Real?"
 description: Explore the riddle of the lone dream world versus the populated waking world, learning why the waking world is deemed real and probing consciousness.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:05:58.194Z
 updatedTime: 2026-03-08T04:05:58.194Z
 chatId: 6df25db7-81ed-4979-8c61-9d83b930aea8

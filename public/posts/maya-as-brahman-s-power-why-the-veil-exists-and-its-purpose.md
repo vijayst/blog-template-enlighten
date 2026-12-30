@@ -2,9 +2,8 @@
 slug: maya-as-brahman-s-power-why-the-veil-exists-and-its-purpose
 title: "Maya as Brahman's Power: Why the Veil Exists and Its Purpose"
 description: Explore why Maya, the veiling and projecting power, is an inseparable aspect of Brahman, its role in divine play, and how understanding it leads to liberation.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-03-08T04:07:27.554Z
 updatedTime: 2026-03-08T04:07:27.554Z
 chatId: ee3d3da2-7b1f-488c-9f72-dfcb06e671a7

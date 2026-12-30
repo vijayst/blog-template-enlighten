@@ -2,9 +2,8 @@
 slug: osho-s-core-teachings-presence-freedom-and-dynamic-meditation
 title: "Osho’s Core Teachings: Presence, Freedom, and Dynamic Meditation"
 description: Explore Osho’s essence—present‑moment awareness, dynamic meditations, love, sexuality, and radical freedom—while noting his controversies and lasting influence.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:05:38.982Z
 updatedTime: 2026-03-08T04:05:38.982Z
 chatId: 7ca138bc-581c-4d8a-a26c-943b48f9d812

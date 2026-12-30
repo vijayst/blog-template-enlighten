@@ -2,9 +2,9 @@
 slug: mastering-food-cravings-the-advaita-way
 title: "Mastering Food Cravings: The Advaita Way"
 description: Discover how to handle food cravings through the lens of Advaita Vedanta. Shift from control to consciousness and end the struggle with desire.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ar
+archived: true
 createdTime: 2026-07-04T19:46:18.785Z
 updatedTime: 2026-07-04T19:46:18.785Z
 chatId: 0f0de6e0-ceae-48e2-bc20-24e035057805

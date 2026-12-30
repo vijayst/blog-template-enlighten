@@ -2,9 +2,8 @@
 slug: shift-from-tamas-to-sattva-a-two-phase-guide-to-balance-body-mind-spirit
 title: "Shift From Tamas to Sattva: A Two‑Phase Guide to Balance Body, Mind & Spirit"
 description: Learn a two‑step method to move from Tamas, channel energizing Rajas, and settle into Sattva. Includes diet, routine, breathwork and meditation tips.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:07:20.917Z
 updatedTime: 2026-03-08T04:07:20.917Z
 chatId: d669a028-9e5b-4e03-89e7-d6a61b69d98a

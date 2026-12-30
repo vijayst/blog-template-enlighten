@@ -2,9 +2,8 @@
 slug: advaita-vedanta-explained-brahman-maya-mind-and-action
 title: "Advaita Vedanta Explained: Brahman, Maya, Mind, and Action"
 description: "Explore Advaita Vedanta: Brahman as the absolute, the mind as a mirror, Maya’s illusion, and karma’s role in the relative world, pointing to non‑dual insight."
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:07:35.334Z
 updatedTime: 2026-03-08T04:07:35.334Z
 chatId: a4f6707e-1f19-443e-ad92-956e54d1823b

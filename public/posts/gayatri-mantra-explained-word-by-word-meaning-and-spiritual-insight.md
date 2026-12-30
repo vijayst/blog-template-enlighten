@@ -2,9 +2,8 @@
 slug: gayatri-mantra-explained-word-by-word-meaning-and-spiritual-insight
 title: "Gayatri Mantra Explained: Word‑by‑Word Meaning and Spiritual Insight"
 description: Discover a detailed, word‑by‑word breakdown of the Gayatri Mantra, its literal meanings, and how each line guides spiritual insight.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-03-08T04:06:46.495Z
 updatedTime: 2026-03-08T04:06:46.495Z
 chatId: 6c881eff-7556-4aad-aa12-b5c4e04f9feb

@@ -2,9 +2,8 @@
 slug: yoga-s-guide-to-mastering-the-sense-organs-through-pratyahara
 title: Yoga’s Guide to Mastering the Sense Organs Through Pratyahara
 description: Discover yoga’s Pratyahara to withdraw the senses—using ethical living, breath work, mindful observation, and concentration—to turn sensory input into inner calm.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T21:49:56.321Z
 updatedTime: 2026-03-08T21:49:56.321Z
 chatId: cdf21983-c018-4e89-a58e-422b12dc34cb

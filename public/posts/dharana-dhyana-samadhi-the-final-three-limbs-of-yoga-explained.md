@@ -2,9 +2,8 @@
 slug: dharana-dhyana-samadhi-the-final-three-limbs-of-yoga-explained
 title: "Dharana, Dhyana, Samadhi: The Final Three Limbs of Yoga Explained"
 description: Explore the progression from concentration (Dharana) to meditation (Dhyana) and absorption (Samadhi) in Patanjali’s Yoga Sutras, with analogies and tips.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:06:16.425Z
 updatedTime: 2026-03-08T04:06:16.425Z
 chatId: 5952f095-710b-4926-90d8-b5b8893990d9

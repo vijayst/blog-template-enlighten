@@ -2,9 +2,8 @@
 slug: adi-shankara-unifying-hindu-thought-through-advaita-vedanta
 title: "Adi Shankara: Unifying Hindu Thought Through Advaita Vedanta"
 description: Adi Shankara revived Vedanta, penned commentaries, founded Mathas, and linked Hindu traditions through Shanmata system, merging philosophy with devotion.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:06:37.718Z
 updatedTime: 2026-03-08T04:06:37.718Z
 chatId: 611b0139-38d0-4251-aaee-fc609aa00aa7

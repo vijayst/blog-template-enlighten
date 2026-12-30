@@ -2,9 +2,8 @@
 slug: understanding-adhy-sa-how-the-world-super-imposes-on-unchanging-brahman
 title: "Understanding Adhyāsa: How the World Super‑imposes on Unchanging Brahman"
 description: Explore Advaita’s Adhyāsa—the overlay of changing world onto unchanging Brahman—and see logical, experiential proof that Brahman alone is immutable reality.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T21:50:10.427Z
 updatedTime: 2026-03-08T21:50:10.427Z
 chatId: 740d6677-2b82-4ecd-8ce5-be5ca5e37cfa

@@ -2,9 +2,8 @@
 slug: shirdi-sai-baba-s-timeless-teachings-faith-love-service-inner-peace
 title: "Shirdi Sai Baba’s Timeless Teachings: Faith, Love, Service & Inner Peace"
 description: Explore Shirdi Sai Baba’s core teachings—faith, selfless love, service, detachment, forgiveness, and simple living—to cultivate inner peace and universal compassion.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:08:13.410Z
 updatedTime: 2026-03-08T04:08:13.410Z
 chatId: 90e2d631-6d69-4912-bffd-73d03fcb4dcc

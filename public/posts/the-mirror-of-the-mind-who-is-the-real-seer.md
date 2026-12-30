@@ -2,9 +2,8 @@
 slug: the-mirror-of-the-mind-who-is-the-real-seer
 title: "The Mirror of the Mind: Who Is the Real Seer?"
 description: If the Self is light and the mind is a mirror, who is seeing? Explore the paradox of the Reflected Self and discover who is truly looking.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-07-20T03:56:25.334Z
 updatedTime: 2026-07-20T03:56:25.334Z
 chatId: a4361524-16bc-4cb0-a77e-f452befb6e45

@@ -2,9 +2,8 @@
 slug: the-gunas-in-patanjali-s-yoga-sutras-from-tamas-to-kaivalya
 title: "The Gunas in Patanjali’s Yoga Sutras: From Tamas to Kaivalya"
 description: Explore Patanjali's Yoga Sutras' three gunas—Tamas, Rajas, Sattva—how they shape experience, and the path to transcending them for true liberation.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:07:45.001Z
 updatedTime: 2026-03-08T04:07:45.001Z
 chatId: d8c6f926-8675-4b0d-9a6d-8c703d777194

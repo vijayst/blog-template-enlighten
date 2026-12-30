@@ -2,9 +2,8 @@
 slug: four-mah-v-kyas-core-upanishadic-truths-of-advaita-vedanta
 title: "Four Mahāvākyas: Core Upanishadic Truths of Advaita Vedanta"
 description: Explore the four Mahāvākyas—Prajñānam Brahma, Aham Brahmāsmi, Tat Tvam Asi, Ayam Ātma Brahma—and learn how each reveals the non‑dual unity of Ātman and Brahman.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-03-08T21:50:21.074Z
 updatedTime: 2026-03-08T21:50:21.074Z
 chatId: eb4571b7-980b-4f72-96c3-4fb24c500de2

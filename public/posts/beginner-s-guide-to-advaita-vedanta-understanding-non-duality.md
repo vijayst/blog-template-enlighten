@@ -2,9 +2,8 @@
 slug: beginner-s-guide-to-advaita-vedanta-understanding-non-duality
 title: "Beginner’s Guide to Advaita Vedanta: Understanding Non‑Duality"
 description: Learn the basics of Advaita Vedanta, its core concepts, simple practices, and modern resources to experience non‑dual awareness in daily life.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-09-08T02:11:31.611Z
 updatedTime: 2026-09-08T02:11:31.611Z
 chatId: 48f8a342-39bb-420d-87d8-f9a937b0a8e0

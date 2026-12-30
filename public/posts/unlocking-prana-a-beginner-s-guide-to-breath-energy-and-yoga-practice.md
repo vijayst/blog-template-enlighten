@@ -2,9 +2,8 @@
 slug: unlocking-prana-a-beginner-s-guide-to-breath-energy-and-yoga-practice
 title: "Unlocking Prana: A Beginner’s Guide to Breath, Energy, and Yoga Practice"
 description: Discover prana basics, essential pranayama breaths, safety guidance, and top resources to deepen your breathwork practice.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T21:49:26.935Z
 updatedTime: 2026-03-08T21:49:26.935Z
 chatId: 7a29c14c-fcf4-4563-9b6f-4f6a38fed493

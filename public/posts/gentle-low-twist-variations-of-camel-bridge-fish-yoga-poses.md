@@ -2,9 +2,9 @@
 slug: gentle-low-twist-variations-of-camel-bridge-fish-yoga-poses
 title: Gentle Low‑Twist Variations of Camel, Bridge & Fish Yoga Poses
 description: Discover gentle, low‑twist variations of Camel, Bridge, and Fish yoga poses. Step‑by‑step guides, props, safety tips, and a 15‑minute flow for safe back‑bending.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ar
+archived: true
 createdTime: 2026-03-08T04:05:31.354Z
 updatedTime: 2026-03-08T04:05:31.354Z
 chatId: f28da039-0e26-49fc-b6da-0a1db7a5838d

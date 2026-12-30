@@ -2,9 +2,8 @@
 slug: essential-books-to-explore-ramana-maharshi-s-life-and-teachings
 title: Essential Books to Explore Ramana Maharshi’s Life and Teachings
 description: Discover a curated guide to Ramana Maharshi’s core teachings, dialogues, biographies, and practical self‑inquiry manuals—perfect for beginners and seasoned seekers alike.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:07:57.975Z
 updatedTime: 2026-03-08T04:07:57.975Z
 chatId: f67d158f-a3dd-4edd-82f4-5736a15fe3b4

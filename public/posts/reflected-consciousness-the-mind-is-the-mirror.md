@@ -2,9 +2,8 @@
 slug: reflected-consciousness-the-mind-is-the-mirror
 title: "Reflected Consciousness: The Mind is the Mirror"
 description: If awareness is a reflection, what is the mirror? Explore the Sun and Mirror analogy in Non-Duality to uncover your true nature.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-06-29T03:46:47.835Z
 updatedTime: 2026-06-29T03:46:47.835Z
 chatId: 2c92d611-9659-4688-99c5-3af9131ad5aa

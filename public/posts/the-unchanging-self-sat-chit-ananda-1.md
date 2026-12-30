@@ -2,9 +2,8 @@
 slug: the-unchanging-self-sat-chit-ananda-1
 title: "The Unchanging Self: Sat, Chit, Ananda"
 description: Dive into Vedanta to understand the Self as Sat, Chit, and Ananda. Learn why the intellect fails to grasp the unchanging witness of our existence.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-08-11T03:54:46.542Z
 updatedTime: 2026-08-11T03:54:46.542Z
 chatId: e2cfffaa-612b-4477-9849-ce524103b786

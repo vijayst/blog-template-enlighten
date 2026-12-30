@@ -2,9 +2,8 @@
 slug: timeless-insight-from-vivekachudamani-brahman-maya-and-the-true-self
 title: "Timeless Insight from Vivekachudamani: Brahman, Maya, and the True Self"
 description: Explore Shankaracharya’s key verse from Vivekachudamani—Brahman as reality, the world as illusion, the self as Brahman—and steps to awaken self‑knowledge.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:08:19.725Z
 updatedTime: 2026-03-08T04:08:19.725Z
 chatId: bc15ac35-9c5c-4d94-be72-23880189a9f3

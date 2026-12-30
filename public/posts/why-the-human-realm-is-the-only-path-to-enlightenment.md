@@ -2,9 +2,8 @@
 slug: why-the-human-realm-is-the-only-path-to-enlightenment
 title: Why the Human Realm is the Only Path to Enlightenment
 description: Why is the Human realm the only path to Nirvana? Discover why the God realm is a trap of pleasure and how suffering serves as the prerequisite for liberation.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-06-03T23:11:37.884Z
 updatedTime: 2026-06-03T23:11:37.884Z
 chatId: 2c3158b5-fb80-49f2-b1c8-87bce84ed79a

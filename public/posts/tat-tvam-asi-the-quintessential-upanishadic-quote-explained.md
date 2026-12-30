@@ -2,9 +2,8 @@
 slug: tat-tvam-asi-the-quintessential-upanishadic-quote-explained
 title: Tat Tvam Asi – The Quintessential Upanishadic Quote Explained
 description: Discover why "Tat Tvam Asi" from the Chandogya Upanishad is hailed as the ultimate Upanishadic insight, with a meditation guide and related verses.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-03-12T03:30:53.871Z
 updatedTime: 2026-03-12T03:30:53.871Z
 chatId: 0ce1b82c-c84f-4776-ba24-e4aac64f3b7e

@@ -2,9 +2,8 @@
 slug: why-kindness-matters-even-if-we-re-cosmic-specks
 title: Why Kindness Matters Even If We’re Cosmic Specks
 description: Explore how compassion creates meaning, boosts wellbeing, and guides ethical action despite humanity’s fleeting, insignificant place in the universe.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-11-27T05:27:13.501Z
 updatedTime: 2026-11-27T05:27:13.501Z
 chatId: e0ead350-d7c2-4046-8764-3ebad4d62bba

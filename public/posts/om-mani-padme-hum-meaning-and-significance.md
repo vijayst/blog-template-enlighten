@@ -2,9 +2,8 @@
 slug: om-mani-padme-hum-meaning-and-significance
 title: "Om Mani Padme Hum: Meaning and Significance"
 description: Discover the profound meaning of the Tibetan mantra Om Mani Padme Hum. Learn about the jewel in the lotus and how to purify your mind.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-06-03T14:23:10.235Z
 updatedTime: 2026-06-03T14:23:10.235Z
 chatId: 4110f3f9-e4f9-4a71-806e-a16008012ef2

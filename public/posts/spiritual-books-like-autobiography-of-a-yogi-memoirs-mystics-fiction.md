@@ -2,9 +2,8 @@
 slug: spiritual-books-like-autobiography-of-a-yogi-memoirs-mystics-fiction
 title: "Spiritual Books Like Autobiography of a Yogi: Memoirs, Mystics & Fiction"
 description: Explore a curated list of spiritual books that echo Yogananda’s Autobiography of a Yogi—miraculous memoirs, Western seekers, lineage insights, and fiction.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:06:07.240Z
 updatedTime: 2026-03-08T04:06:07.240Z
 chatId: 76a12ec8-abc9-4d2c-9f0a-3ec011024d62

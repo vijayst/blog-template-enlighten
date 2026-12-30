@@ -2,9 +2,8 @@
 slug: the-four-immeasurables-transforming-heart-and-mind
 title: "The Four Immeasurables: Transforming Heart and Mind"
 description: Unlock the power of the Four Immeasurables. Learn how Loving-Kindness, Compassion, Sympathetic Joy, and Equanimity can transform your life.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-06-16T18:40:03.410Z
 updatedTime: 2026-06-16T18:40:03.410Z
 chatId: 3324366d-5161-4d74-89d7-022642a9396a

@@ -2,9 +2,8 @@
 slug: key-lessons-from-the-devi-kalottara-direct-wisdom-for-daily-life
 title: "Key Lessons from the Devi Kalottara: Direct Wisdom for Daily Life"
 description: Explore striking verses from the Devi Kalottara that reveal the ever‑present Self, and learn simple ways to apply Kashmir Shaivism’s insight daily.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T21:49:13.901Z
 updatedTime: 2026-03-08T21:49:13.901Z
 chatId: a1a60650-059d-44ef-b158-79e95a853253

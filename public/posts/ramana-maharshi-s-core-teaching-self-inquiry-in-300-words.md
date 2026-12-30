@@ -2,9 +2,8 @@
 slug: ramana-maharshi-s-core-teaching-self-inquiry-in-300-words
 title: "Ramana Maharshi’s Core Teaching: Self‑Inquiry in 300 Words"
 description: Explore Ramana Maharshi’s core teaching in under 300 words—self‑inquiry, non‑dual awareness, ego dissolution, and simple daily steps for inner freedom.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:08:05.533Z
 updatedTime: 2026-03-08T04:08:05.533Z
 chatId: eba77f83-e052-4dc0-9330-824e3993e42c

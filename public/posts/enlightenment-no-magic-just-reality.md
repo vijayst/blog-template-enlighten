@@ -2,9 +2,9 @@
 slug: enlightenment-no-magic-just-reality
 title: "Enlightenment: No Magic, Just Reality"
 description: Demystify spirituality. Enlightenment isn't magic; it's a grounded practice of facing reality, accepting change, and finding peace amidst suffering.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ar
+archived: true
 createdTime: 2026-08-11T01:48:34.095Z
 updatedTime: 2026-08-11T01:48:34.095Z
 chatId: b07807ec-ba03-4fcb-95c6-9246dfd78668

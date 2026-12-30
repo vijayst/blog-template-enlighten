@@ -2,9 +2,9 @@
 slug: transforming-hatred-with-yoga-practices-for-compassion-inner-peace
 title: "Transforming Hatred with Yoga: Practices for Compassion & Inner Peace"
 description: Discover yogic tools—ahimsa, pratipaksha bhavana, breathwork, and gentle asanas—to recognize, transform, and release hatred, fostering lasting inner peace.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ar
+archived: true
 createdTime: 2026-03-08T04:07:08.401Z
 updatedTime: 2026-03-08T04:07:08.401Z
 chatId: 34f1d7c5-cb6a-474a-a48c-ec0fea0cf882

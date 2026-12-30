@@ -2,9 +2,8 @@
 slug: advaita-s-use-of-hindu-myths-from-pur-as-to-tantra
 title: "Advaita’s Use of Hindu Myths: From Purāṇas to Tantra"
 description: Discover how Advaita Vedanta uses Purāṇic tales, Tantra rituals, and the Hindu pantheon as skillful means, turning mythic devotion into non‑dual insight.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-09-11T18:15:57.412Z
 updatedTime: 2026-09-11T18:15:57.412Z
 chatId: 99822e7e-c12e-48f0-8acc-cf873015279f

@@ -2,9 +2,8 @@
 slug: bhagavad-gita-vs-upani-ads-which-scripture-suits-your-spiritual-path
 title: "Bhagavad Gita vs Upaniṣads: Which Scripture Suits Your Spiritual Path?"
 description: Compare the Bhagavad Gita and Upaniṣads—styles, goals, audience—to choose the text that guides your spiritual path.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-13T02:52:49.280Z
 updatedTime: 2026-03-13T02:52:49.280Z
 chatId: 1c0af30d-5ebd-4f2f-b47d-6669e6e20cd3

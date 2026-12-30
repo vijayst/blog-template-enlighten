@@ -2,9 +2,8 @@
 slug: seeing-desire-as-illusion-advaita-s-quick-path-to-liberation
 title: "Seeing Desire as Illusion: Advaita’s Quick Path to Liberation"
 description: Learn why battling hidden desires fuels the problem, and how Advaita Vedānta’s simple witness practice dissolves cravings by revealing the true Self.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:06:57.863Z
 updatedTime: 2026-03-08T04:06:57.863Z
 chatId: 230e7d6c-b3dc-4718-bed6-d45aef72754f

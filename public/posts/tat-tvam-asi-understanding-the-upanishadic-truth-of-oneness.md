@@ -2,9 +2,8 @@
 slug: tat-tvam-asi-understanding-the-upanishadic-truth-of-oneness
 title: "Tat Tvam Asi: Understanding the Upanishadic Truth of Oneness"
 description: Explore the meaning of ‘Tat Tvam Asi’—that the individual self is the absolute reality—its role in Advaita, meditation practice, and everyday compassion.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-09-29T02:22:31.375Z
 updatedTime: 2026-09-29T02:22:31.375Z
 chatId: 00c69169-87cd-4ec2-8a26-4edbe268b2d6

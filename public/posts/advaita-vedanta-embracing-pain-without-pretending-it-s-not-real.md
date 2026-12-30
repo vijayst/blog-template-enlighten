@@ -2,9 +2,8 @@
 slug: advaita-vedanta-embracing-pain-without-pretending-it-s-not-real
 title: "Advaita Vedanta: Embracing Pain Without Pretending It’s Not Real"
 description: Learn how non-dual teachings address pain and tension without spiritual bypassing, focusing on awareness, acceptance, and gentle grounding practices.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-12-28T02:25:40.337Z
 updatedTime: 2026-12-28T02:25:40.337Z
 chatId: b996bc70-3372-41f8-bc3e-7aacb0bfb21d

@@ -2,9 +2,8 @@
 slug: beyond-ignorance-and-knowledge-the-isha-upanishad-s-middle-way-path
 title: "Beyond Ignorance and Knowledge: The Isha Upanishad’s Middle‑Way Path"
 description: Explore the Isha Upanishad’s warning against worshipping only ignorance or only knowledge, and its middle‑way of self‑less action and devotion that reveals the Self.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: kb
 createdTime: 2026-08-29T17:47:15.473Z
 updatedTime: 2026-08-29T17:47:15.473Z
 chatId: c731d4b1-1bd7-4406-86d9-5b3aac8592ab

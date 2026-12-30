@@ -2,9 +2,8 @@
 slug: quiet-the-mind-guided-meditation-to-release-the-urge-to-do
 title: "Quiet the Mind: Guided Meditation to Release the Urge to ‘Do’"
 description: A step‑by‑step guided meditation that moves you from constant ‘do‑mode’ to a calm state, using breath, hand anchoring, cloud visual to quiet chatter.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:05:48.668Z
 updatedTime: 2026-03-08T04:05:48.668Z
 chatId: 61df0b03-9e5c-4975-a27c-37aeddced53e

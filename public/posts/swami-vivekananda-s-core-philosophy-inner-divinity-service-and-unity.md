@@ -2,9 +2,8 @@
 slug: swami-vivekananda-s-core-philosophy-inner-divinity-service-and-unity
 title: "Swami Vivekananda’s Core Philosophy: Inner Divinity, Service, and Unity"
 description: Explore Swami Vivekananda’s timeless teachings on inner divinity, selfless service, the four yogas, and universal religious harmony.
-author: Vijay Thiru CA
+author: Vijay Thirugnanam
 coverImage: ""
-type: ex
 createdTime: 2026-03-08T04:06:22.480Z
 updatedTime: 2026-03-08T04:06:22.480Z
 chatId: 505854e0-d93f-45b5-92db-bdc382829227
