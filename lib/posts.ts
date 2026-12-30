@@ -16,14 +16,16 @@ export function parsePost(slug: string, source: string) {
       || !Number.isFinite(createdTime) || !Number.isFinite(updatedTime)) {
     throw new Error("Check slug, title and timestamps");
   }
+  const cover = typeof data.coverImage === "string" ? data.coverImage.trim() : "";
   const summary: BlogPost = {
     slug,
     chatId: typeof data.chatId === "string" ? data.chatId : slug,
     title: data.title,
     description: typeof data.description === "string" ? data.description : "",
     author: typeof data.author === "string" ? data.author : "",
-    coverImage: typeof data.coverImage === "string" ? data.coverImage : "",
-    type: data.type === "ar" || data.type === "kb" ? data.type : "ex",
+    coverImage: /^(?:\/(?!\/)|https?:\/\/)/i.test(cover) ? cover : "",
+    archived: data.archived === true || (data.archived === undefined && data.type === "ar"),
+    type: data.type === "kb" ? "kb" : "ex",
     redirects: Array.isArray(data.redirects)
       ? data.redirects.filter((id: unknown) => typeof id === "string" && validSlug.test(id)) : [],
     createdTime,
